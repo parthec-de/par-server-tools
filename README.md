@@ -32,7 +32,7 @@ flowchart LR
     DB[("Postgres / MySQL / MongoDB")]
     VOL["Volumes"]
     DIR["Directories"]
-    PB["parbackup"]
+    PB["<br/><br/><br/><br/>parbackup<br/><br/><br/><br/>"]
     PA["paralert"]
   end
   PF --> PB
